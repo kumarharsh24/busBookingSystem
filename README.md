@@ -503,7 +503,7 @@ This project is released under the **MIT License** — see [LICENSE](./LICENSE).
 
 ## 🙌 Credits
 
-* **Author:** Atharva Honparkhe (RepoRogue123)
+* **Author:** Kumar Harsh
 * UI: Ant Design, Tailwind, DaisyUI
 * Backend: Express, Mongoose
 
